@@ -1,2 +1,5 @@
-# Common
-The purpose of this repository is to create a simple website on Github Pages and provide it as a home page of an app in the Google Cloud.
+# My Drive Backup
+
+A personal tool that connects rclone to my own Google Drive for file backup and sync.
+
+[Privacy Policy](privacy.md)
